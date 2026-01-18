@@ -1,0 +1,16 @@
+{
+  "name": "poetry-website",
+  "version": "1.0.0",
+  "description": "A poetic website with visitor tracking",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "serve ."
+  },
+  "keywords": ["poetry", "website", "tracking"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
